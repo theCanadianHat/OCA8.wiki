@@ -25,7 +25,7 @@ I am currently studying for the OCA8 exam. This repository is for the example co
 * 3/3/18 - 3/10/18
   * [ ] Reach Chapter 6
   * [ ] Complete and review Chapter 6's review questions
-  * [ ] Schedule Exam
+  * [ ] Schedule OCA8 Exam
 * 3/11/18
   * [ ] Complete and review practice exam 1
 * 3/12/18
