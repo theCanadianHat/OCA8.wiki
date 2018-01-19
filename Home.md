@@ -41,9 +41,18 @@ I am currently studying for the OCA8 exam. This repository is for the example co
   * Java Basics
   * Working with Java Data Types
 * [OCA: Chapter 2](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-2)
+  * Using Operators and Decision Constructs
+  * Using Loop Constructs
 * [OCA: Chapter 3](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-3)
+  * Using Operators and Decision Constructs
+  * Creating and Using Arrays
+  * Working with Selected Classes from the Java API
 * [OCA: Chapter 4](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-4)
+  * Working with Methods and Encapsulation
+  * Working with Selected Classes from the Java API
 * [OCA: Chapter 5](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-5)
+  * Working with Inheritance
 * [OCA: Chapter 6](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-6)
+  * Handling Exceptions
 
 ## OCP Chapter's Main Focus
