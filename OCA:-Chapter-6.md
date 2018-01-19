@@ -1,4 +1,4 @@
-# Chapter 6
+# OCA: Chapter 6
 ## Covered Exam Objectives
 ### Handling Exceptions
 - Differentiate among checked exceptions, unchecked exceptions, and errors
