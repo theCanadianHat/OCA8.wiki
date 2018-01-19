@@ -1,6 +1,37 @@
 # Welcome to the OCA8 wiki!
 
-These are the notes I have taken while studying for the OCA Programmer 1.
+I am currently studying for the OCA8 exam. This repository is for the example code and notes I have taken while studying. The assessments and practice exams will also be stored here. If you too are studying for the OCA8 feel free to look around. I am using the study guide OCA / OCP Java SE 8 Programmer Certification Kit: Exam 1Z0-808 and Exam 1Z0-809 / Edition 1.
+
+## Game Plan
+* 1/17/18 - 1/21/18
+  * [X] Read Introduction
+  * [X] Read Appendix B: Study Tips
+  * [ ] Complete and review assessment test
+* 1/22/18 - 1/29/18
+  * [ ] Read Chapter 1
+  * [ ] Complete and review Chapter 1's review questions
+* 1/30/18 - 2/6/18
+  * [ ] Read Chapter 2
+  * [ ] Complete and review Chapter 2's review questions
+* 2/7/18 - 2/14/18
+  * [ ] Read Chapter 3
+  * [ ] Complete and review Chapter 3's review questions
+* 2/15/18 - 2/22/18
+  * [ ] Read Chapter 4
+  * [ ] Complete and review Chapter 4's review questions
+* 2/23/18 - 3/2/18
+  * [ ] Read Chapter 5
+  * [ ] Complete and review Chapter 5's review questions
+* 3/3/18 - 3/10/18
+  * [ ] Reach Chapter 6
+  * [ ] Complete and review Chapter 6's review questions
+  * [ ] Schedule Exam
+* 3/11/18
+  * [ ] Complete and review practice exam 1
+* 3/12/18
+  * [ ] Complete and review practice exam 2
+* 3/13/18
+  * [ ] Complete and review practice exam 3
 
 ## Chapter Main Focus
 * [Chapter 1](https://github.com/theCanadianHat/OCA8/wiki/Chapter-1)
@@ -9,5 +40,3 @@ These are the notes I have taken while studying for the OCA Programmer 1.
 * [Chapter 4](https://github.com/theCanadianHat/OCA8/wiki/Chapter-4)
 * [Chapter 5](https://github.com/theCanadianHat/OCA8/wiki/Chapter-5)
 * [Chapter 6](https://github.com/theCanadianHat/OCA8/wiki/Chapter-6)
-
-## My Notes
