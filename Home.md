@@ -38,6 +38,8 @@ I am currently studying for the OCA8 exam. This repository is for the example co
 
 ## OCA Chapter's Main Focus
 * [OCA: Chapter 1](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-1)
+  * Java Basics
+  * Working with Java Data Types
 * [OCA: Chapter 2](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-2)
 * [OCA: Chapter 3](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-3)
 * [OCA: Chapter 4](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-4)
