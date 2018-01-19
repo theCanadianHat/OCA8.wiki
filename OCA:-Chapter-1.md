@@ -1,5 +1,5 @@
 # OCA: Chapter 1
-[My Notes for OCA: Chapter 1](https://github.com/theCanadianHat/OCA8/wiki/Chapter-1-Notes)
+[My Notes for OCA: Chapter 1](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-1-Notes)
 ## Covered Exam Objectives
 ### Java Basics
 - Define the scope of variables
