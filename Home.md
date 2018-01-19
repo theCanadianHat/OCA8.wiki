@@ -34,10 +34,14 @@ I am currently studying for the OCA8 exam. This repository is for the example co
 * 3/13/18
   * [ ] Complete and review practice exam 3
 
-## Chapter's Main Focus
+### OCP8
+
+## OCA Chapter's Main Focus
 * [OCA: Chapter 1](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-1)
 * [OCA: Chapter 2](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-2)
 * [OCA: Chapter 3](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-3)
 * [OCA: Chapter 4](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-4)
 * [OCA: Chapter 5](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-5)
 * [OCA: Chapter 6](https://github.com/theCanadianHat/OCA8/wiki/OCA:-Chapter-6)
+
+## OCP Chapter's Main Focus
