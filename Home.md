@@ -3,6 +3,7 @@
 I am currently studying for the OCA8 exam. This repository is for the example code and notes I have taken while studying. The assessments and practice exams will also be stored here. If you too are studying for the OCA8 feel free to look around. I am using the study guide OCA / OCP Java SE 8 Programmer Certification Kit: Exam 1Z0-808 and Exam 1Z0-809 / Edition 1.
 
 ## Game Plan
+### OCA8
 * 1/17/18 - 1/21/18
   * [X] Read Introduction
   * [X] Read Appendix B: Study Tips
