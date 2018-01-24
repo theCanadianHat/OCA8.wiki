@@ -1,1 +1,56 @@
 # Notes for OCA: Chapter 1
+
+- A Java class consists of members called fields and methods
+- An object is an instance of a Java class
+- There are three styles of comments
+  - single line //
+  - multiline /* */
+  - Javadoc /** */
+- Java begins execution of your program at the method `main()`
+  - common main signature: `public static void main(String[] args)`
+  - arguments are passed into the program via the command line after the class name that contains the main method
+  - looks like `java className firstArgument`
+  - `args` starts indexing at 0
+- Java code is organized into packages
+  - access code in different packages using the `import` statement
+  - the wildcard (*) can be used to import all classes in a package
+    - it will not import packages found in the parent package
+  - `java.lang` is imported by default and does not beed to be imported
+- Constructors create java objects
+  - constructors match the class name but do not have a return type
+  - when an object is initialized, fields and code blocks are executed prior to the call to the constructor
+- Primitive types are the building blocks of Java
+  - Java's primitive types and default values
+    - `char` -> `\u0000` (NUL)
+    - `boolean` -> `false`
+    - `byte`, `short`, `int`, `long` -> `0`
+    - `double`, `float` -> `0.0` 
+  - combinations of primitive types make up reference type
+  - reference types can have methods and be set to `null`
+  - numeric literals are allowed to begin with
+    - 0 (octal)
+    - 0x, 0X (hex)
+    - 0b, 0B (binary)
+  - numeric literals can also contain underscores as long as they are only present between two numbers
+- Declaring a variable requires stating a data type and name for the variable
+  - variables that represent fields in a class are automatically initialized to their type's default value
+  - local variables must be specifically initialized
+  - variable names my contain letters, numbers, $, and underscores
+  - variable names can not begin with numbers
+- There are three kinds of variables depending on their scope
+  - instance: variables that belong to an instance of a class (non-static)
+  - class: variables that belong to the class itself (static)
+  - local: variables that are defined inside a method or code block
+- Order matters for certain statements in a Java class
+  - first line: package
+  - under package: imports
+  - under imports: class declaration
+  - inside class declaration: methods and fields can go in any order
+- Garbage collection is used to remove object from memory when they are no longer referenced
+  - Objects loose reference when they are no longer being referenced or the reference goes out of scope
+  - the `finalize()` method will run once for each object if/when it is first garbage collected
+- Java is object oriented, meaning all code is in classes
+  - access modifiers allow for encapsulation
+  - Java is platform independent and is compiled into bytecode
+  - Java does not provide pointers or operator overloading
+  - Java is secure because it runs inside it's own virtual machine
