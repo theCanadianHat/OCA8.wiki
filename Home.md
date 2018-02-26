@@ -19,6 +19,8 @@ I am currently studying for the OCA8 exam. This repository is for the example co
   * [X] Complete and review Chapter 3's review questions
 * ~~2/15/18 - 2/22/18~~
   * [X] Read Chapter 4 - Completed 2/25/18
+  * [ ] Complete sample code for Chapter 4
+  * [ ] Complete sample code for previous Chapters
   * [ ] Complete and review Chapter 4's review questions
 * 2/23/18 - 3/2/18
   * [ ] Read Chapter 5
