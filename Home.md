@@ -7,18 +7,18 @@ I am currently studying for the OCA8 exam. This repository is for the example co
 * 1/17/18 - 1/21/18
   * [X] Read Introduction
   * [X] Read Appendix B: Study Tips
-  * [ ] Complete and review assessment test
+  * [X] Complete and review assessment test
 * 1/22/18 - 1/29/18
-  * [ ] Read Chapter 1
-  * [ ] Complete and review Chapter 1's review questions
+  * [X] Read Chapter 1
+  * [X] Complete and review Chapter 1's review questions
 * 1/30/18 - 2/6/18
-  * [ ] Read Chapter 2
-  * [ ] Complete and review Chapter 2's review questions
+  * [X] Read Chapter 2
+  * [X] Complete and review Chapter 2's review questions
 * 2/7/18 - 2/14/18
-  * [ ] Read Chapter 3
-  * [ ] Complete and review Chapter 3's review questions
-* 2/15/18 - 2/22/18
-  * [ ] Read Chapter 4
+  * [X] Read Chapter 3
+  * [X] Complete and review Chapter 3's review questions
+* ~~2/15/18 - 2/22/18~~
+  * [X] Read Chapter 4 - Completed 2/25/18
   * [ ] Complete and review Chapter 4's review questions
 * 2/23/18 - 3/2/18
   * [ ] Read Chapter 5
